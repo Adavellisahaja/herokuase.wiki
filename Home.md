@@ -1,17 +1,17 @@
-### **Deploying Application on Heroku**
+# **Deploying Application on Heroku**
 
-# **Name: Sahaja Adavelli**
-# **Class I’d: 01**
+ ### **Name: Sahaja Adavelli**
+###  **Class I’d: 01**
 
-# **Deployment link:** https://testinglab10.herokuapp.com/
-# **Assignment Objective:** The purpose of this assignment is to deploy the previous project to Heroku.
+### **Deployment link:** https://testinglab10.herokuapp.com/
+### **Assignment Objective:** The purpose of this assignment is to deploy the previous project to Heroku.
 
-# **Tools Used:** Heroku, GitHub, Webstrom
+### **Tools Used:** Heroku, GitHub, Webstrom
 
-# **Introduction:** 
+### **Introduction:** 
  Heroku is a cloud platform. Here we are deploying lab09 to Heroku.
 
-# **Design/Implementation:**
+### **Design/Implementation:**
 
 Following steps are included to deploy to Heroku
 Step 1: Create Heroku account
@@ -52,14 +52,15 @@ Commit the code and deploy to Heroku
  
 ![](https://github.com/Adavellisahaja/herokuase/blob/master/8.png)
 
-Output:
+### **Output:**
+
 After deploying the code to Heroku, it will give link to access.
  
 ![](https://github.com/Adavellisahaja/herokuase/blob/master/9.png)
  
 ![](https://github.com/Adavellisahaja/herokuase/blob/master/10.png)
 
-Conclusion: From this assignment we learned how to deploy project or code to Heroku.
+### **Conclusion:** From this assignment we learned how to deploy project or code to Heroku.
 
 
 
