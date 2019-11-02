@@ -4,9 +4,11 @@
 ###  **Class I’d: 01**
 
 ### **Deployment link:** https://testinglab10.herokuapp.com/
-### **Assignment Objective:** The purpose of this assignment is to deploy the previous project to Heroku.
+### **Assignment Objective:** 
+The purpose of this assignment is to deploy the previous project to Heroku.
 
-### **Tools Used:** Heroku, GitHub, Webstrom
+### **Tools Used:** 
+Heroku, GitHub, Webstrom
 
 ### **Introduction:** 
  Heroku is a cloud platform. Here we are deploying lab09 to Heroku.
