@@ -62,7 +62,8 @@ After deploying the code to Heroku, it will give link to access.
  
 ![](https://github.com/Adavellisahaja/herokuase/blob/master/10.png)
 
-### **Conclusion:** From this assignment we learned how to deploy project or code to Heroku.
+### **Conclusion:** 
+From this assignment we learned how to deploy project or code to Heroku.
 
 
 
